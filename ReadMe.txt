@@ -1,0 +1,2 @@
+Dentro de cada Ejercicio hay un menu propio de cada ejercicio con el que se busca agilizar la ejecución de cada inciso.
+Simplemente con ejecutar el comando Ej1_menu o Ej2_menu en la linea de comandos se desplegaran estos respectivamente.

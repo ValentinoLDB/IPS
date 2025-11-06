@@ -1,0 +1,9 @@
+indices = find(h ~= 0); % Encuentra los índices donde h no es 0
+posiciones_n = n(indices); % Obtiene los valores de n
+valores_h = h(indices); % Obtiene los valores de h
+
+% Imprime los resultados
+fprintf('Puntos específicos:\n');
+for i = 1:length(indices)
+    fprintf('N = %d, h(N) = %.4f\n', posiciones_n(i), valores_h(i));
+end
